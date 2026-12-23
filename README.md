@@ -1,5 +1,7 @@
 # Web Content & URL Tools MCP Server
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-avaloncompany-web-content-mcp-server-a1be4319/badge.svg)](https://www.tensorblock.co/mcp/servers/github-avaloncompany-web-content-mcp-server-a1be4319)
+
 A remote [Model Context Protocol](https://modelcontextprotocol.io) server that gives AI agents
 **26 tools** for reading and checking the web — no browser, no setup, pay only for successful calls.
 
